@@ -1,0 +1,60 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\Lab12.1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB49BFA-EB09-862A-5206-2BFC22B70B87}|..\\UnitTest32\\UnitTest32.vcxproj|D:\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\UnitTest32\\UnitTest32.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20483C8E-5CE6-473E-B4B2-D0100FA3BCCF}|Lab12.1.vcxproj|D:\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\Lab12.1\\Lab12.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{20483C8E-5CE6-473E-B4B2-D0100FA3BCCF}|Lab12.1.vcxproj|solutionrelative:Lab12.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Lab12.1.cpp",
+              "DocumentMoniker": "D:\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\Lab12.1\\Lab12.1.cpp",
+              "RelativeDocumentMoniker": "Lab12.1.cpp",
+              "ToolTip": "D:\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\Lab12.1\\Lab12.1.cpp",
+              "RelativeToolTip": "Lab12.1.cpp",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAqwNYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-08T19:49:03.045Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest32.cpp",
+              "DocumentMoniker": "D:\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\UnitTest32\\UnitTest32.cpp",
+              "RelativeDocumentMoniker": "..\\UnitTest32\\UnitTest32.cpp",
+              "ToolTip": "D:\\\u042F\u0440\u043E\u0441\u043B\u0430\u0432\\UnitTest32\\UnitTest32.cpp",
+              "RelativeToolTip": "..\\UnitTest32\\UnitTest32.cpp",
+              "ViewState": "AgIAADgAAAAAAAAAAAAqwHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-08T19:49:17.479Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
